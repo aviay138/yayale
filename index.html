@@ -111,6 +111,10 @@ footer h3{color:var(--lime);font-size:30px;margin-bottom:6px}
 .photo img{display:block;width:100%;height:auto;max-width:100%}
 .photo span{position:absolute;bottom:14px;inset-inline:14px;font:700 28px/1 Karantina,sans-serif;color:#1b1b14;text-align:center}
 @media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.wa{position:fixed;bottom:18px;right:18px;z-index:30;display:flex;align-items:center;gap:8px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;background:#25d366;color:#06301a;font-weight:800;text-decoration:none;box-shadow:0 4px 14px #0004}
+.wa:hover{transform:translateY(-2px)}
+.btn.wab{background:#25d366;color:#06301a;border-color:#25d366}
+@media(max-width:560px){.wa span{display:none}.wa{padding:0 15px}}
 /* drawer + dialogs */
 .scrim{position:fixed;inset:0;background:#0008;z-index:40;display:none}
 .scrim.on{display:block}
@@ -181,7 +185,7 @@ footer h3{color:var(--lime);font-size:30px;margin-bottom:6px}
   <div class="txt">
     <h1>מיץ גת.<br><span>סחוט מעלים של הבוקר</span></h1>
     <p class="sub">עלי גת שנקטפו הבוקר, סחוטים קר עם לימון ונענע ומבוקבקים בזכוכית. צמח עתיק בבקבוק, ישיבה טובה, חברים סביב.</p>
-    <div class="row"><a class="btn solid" href="#shop">להזמין מיץ</a><a class="btn" href="#plant">להכיר את הצמח</a></div>
+    <div class="row"><a class="btn solid" href="#shop">להזמין מיץ</a><a class="btn wab" href="https://wa.me/972526322382?text=%D7%94%D7%99%D7%99%21%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%A2%D7%9C%D7%94%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%9E%D7%99%D7%A5%20%D7%94%D7%92%D7%AA%20%F0%9F%8C%BF" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg>וואטסאפ</a><a class="btn" href="#plant">להכיר את הצמח</a></div>
     <div class="fresh"><div><b>אותו יום</b>נקטף, נסחט ונשלח</div><div><b>10% הנחה</b>לסטודנטים, קוד STUDENT</div><div><b>18+</b>בדיקת גיל במסירה</div></div>
   </div>
   <div class="plate" aria-label="איור בוטני של ענף גת ובקבוק מיץ גת">
@@ -261,8 +265,8 @@ footer h3{color:var(--lime);font-size:30px;margin-bottom:6px}
     <div>
       <h2>מי מאחורי עָלֶה</h2>
       <p class="kick" style="margin-top:14px">אני לא חברה גדולה ולא מפעל. אני בן אדם עם ידיים פתוחות, שאוהב צמחים, אנשים, ולילות ארוכים בגינה עם חברים.</p>
-      <p>התחלתי את עלה כי רציתי מיץ גת טרי באמת, שנסחט באהבה ומגיע עם המידע האמיתי ולא עם הבטחות. כל בקבוק עובר דרכי. אם משהו לא בסדר, תתקשרו אליי ישר, 052-6322382, ואני מסדר.</p>
-      <div class="row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn solid" href="#shop" style="background:var(--leaf);color:#f3fbe9;border-color:var(--leaf)">להזמין ממני</a></div>
+      <p>התחלתי את עלה כי רציתי מיץ גת טרי באמת, שנסחט באהבה ומגיע עם המידע האמיתי ולא עם הבטחות. כל בקבוק עובר דרכי. אם משהו לא בסדר, תתקשרו או תכתבו לי בוואטסאפ, 052-6322382, ואני מסדר.</p>
+      <div class="row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn solid" href="#shop" style="background:var(--leaf);color:#f3fbe9;border-color:var(--leaf)">להזמין ממני</a><a class="btn wab" href="https://wa.me/972526322382?text=%D7%94%D7%99%D7%99%21%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%A2%D7%9C%D7%94%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%9E%D7%99%D7%A5%20%D7%94%D7%92%D7%AA%20%F0%9F%8C%BF" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg>לכתוב לי</a></div>
     </div>
   </div>
 </section>
@@ -293,7 +297,7 @@ footer h3{color:var(--lime);font-size:30px;margin-bottom:6px}
 
 <footer class="band">
   <div><h3>עָלֶה</h3><p>מיץ גת טרי, ישיבה טובה, אנשים שאוהבים.</p></div>
-  <div><h3>צרו קשר</h3><p>פניות בטלפון בלבד:<br><a href="tel:0526322382" style="font:700 30px/1.2 Karantina,sans-serif;color:var(--lime);text-decoration:none">052-6322382</a><br>yairmile55@gmail.com</p></div>
+  <div><h3>צרו קשר</h3><p>טלפון או וואטסאפ:<br><a href="tel:0526322382" style="font:700 30px/1.2 Karantina,sans-serif;color:var(--lime);text-decoration:none">052-6322382</a><br>yairmile55@gmail.com</p><a class="btn wab" href="https://wa.me/972526322382?text=%D7%94%D7%99%D7%99%21%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%A2%D7%9C%D7%94%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%9E%D7%99%D7%A5%20%D7%94%D7%92%D7%AA%20%F0%9F%8C%BF" target="_blank" rel="noopener" style="margin-top:10px"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg>וואטסאפ</a></div>
   <div><h3>חשוב</h3><p>מכירה לבני 18+ בלבד. האתר אינו ייעוץ רפואי.</p></div>
 </footer>
 
@@ -307,33 +311,33 @@ footer h3{color:var(--lime);font-size:30px;margin-bottom:6px}
     <div class="r" id="discRow" hidden><span>הנחת סטודנט</span><span id="disc"></span></div>
     <div class="r"><span>משלוח</span><span id="ship"></span></div>
     <div class="r"><span>סה״כ</span><span class="tot" id="tot"></span></div>
-    <button class="btn solid" id="toCheckout" style="width:100%">לתשלום</button>
+    <button class="btn solid" id="toCheckout" style="width:100%">להזמנה</button>
   </div>
 </aside>
 
 <div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coT">
   <form class="sheet" id="coForm" novalidate>
     <button type="button" class="x" id="closeCo" aria-label="סגירה" style="position:absolute;top:14px;left:14px;background:var(--line)">×</button>
-    <h2 id="coT">תשלום</h2>
+    <h2 id="coT">פרטי הזמנה</h2>
     <p class="note" id="coSum" style="margin-top:0"></p>
     <div class="two"><div class="f"><label for="nm">שם מלא</label><input id="nm" autocomplete="name"></div><div class="f"><label for="ph">טלפון</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel"></div></div>
     <div class="two"><div class="f"><label for="ad">כתובת</label><input id="ad" autocomplete="street-address"></div><div class="f"><label for="ct">עיר</label><input id="ct" autocomplete="address-level2"></div></div>
     <div class="f"><label for="slot">חלון משלוח</label><select id="slot"><option>היום 15:00–18:00</option><option>היום 18:00–21:00</option><option>מחר 12:00–15:00</option></select></div>
-    <div class="pay" role="radiogroup" aria-label="אמצעי תשלום"><label><input type="radio" name="pay" value="card" checked>כרטיס אשראי</label><label><input type="radio" name="pay" value="bit">ביט</label><label><input type="radio" name="pay" value="apple">Apple Pay</label></div>
-    <div class="gate-frame">כאן נטען שדה התשלום המאובטח של חברת הסליקה (למשל משולם, טרנזילה או קארדקום). פרטי האשראי לא עוברים דרך האתר.</div>
+    <div class="pay" role="radiogroup" aria-label="אמצעי תשלום"><label><input type="radio" name="pay" value="ביט" checked>ביט</label><label><input type="radio" name="pay" value="פייבוקס">פייבוקס</label><label><input type="radio" name="pay" value="מזומן לשליח">מזומן לשליח</label></div>
+    <div class="gate-frame">ההזמנה נשלחת אליי בוואטסאפ עם כל הפרטים. אני מאשר, ומעבירים תשלום בביט או בפייבוקס.</div>
     <label class="chk"><input type="checkbox" id="adult">אני בן או בת 18 ומעלה, ואציג תעודה מזהה לשליח</label>
     <div class="err" id="err" role="alert"></div>
-    <button class="btn solid" style="width:100%" type="submit" id="payBtn">לתשלום</button>
-    <p class="note" style="text-align:center">גרסת הדגמה: ההזמנה לא נשלחת ואף אחד לא מחויב.</p>
+    <button class="btn wab" style="width:100%" type="submit" id="payBtn">שליחת ההזמנה בוואטסאפ</button>
   </form>
 </div>
 
 <div class="modal" id="done" role="dialog" aria-modal="true" aria-labelledby="dT">
   <div class="sheet" style="text-align:center">
-    <h2 id="dT">יצא לדרך</h2>
-    <p style="margin:10px auto 18px">המיץ נסחט, הבקבוקים בקירור ומחכים לשליח. תזמינו חברים, תוציאו כוסות קטנות.</p>
+    <h2 id="dT">כמעט שם</h2>
+    <p style="margin:10px auto 18px">לחצו על הכפתור, וההזמנה תיפתח אצלכם בוואטסאפ מוכנה לשליחה. אני חוזר אליכם לאישור ותשלום.</p>
     <p class="note" id="orderNo"></p>
-    <button class="btn solid" id="doneOk">סגירה</button>
+    <a class="btn wab" id="waOrder" href="https://wa.me/972526322382?text=%D7%94%D7%99%D7%99%21%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%A2%D7%9C%D7%94%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%9E%D7%99%D7%A5%20%D7%94%D7%92%D7%AA%20%F0%9F%8C%BF" target="_blank" rel="noopener" style="width:100%"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg>פתיחת ההזמנה בוואטסאפ</a>
+    <button class="btn" id="doneOk" style="margin-top:10px">סגירה</button>
   </div>
 </div>
 
@@ -347,6 +351,7 @@ footer h3{color:var(--lime);font-size:30px;margin-bottom:6px}
   </div>
 </div>
 
+<a class="wa" href="https://wa.me/972526322382?text=%D7%94%D7%99%D7%99%21%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%A2%D7%9C%D7%94%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%9E%D7%99%D7%A5%20%D7%94%D7%92%D7%AA%20%F0%9F%8C%BF" target="_blank" rel="noopener" aria-label="שליחת הודעה בוואטסאפ"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg><span>דברו איתי בוואטסאפ</span></a>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -436,14 +441,21 @@ document.addEventListener('click',e=>{
 $('#openCart').onclick=()=>openCart(true);$('#closeCart').onclick=()=>openCart(false);$('#scrim').onclick=()=>openCart(false);
 $('#apply').onclick=()=>{const v=$('#code').value.trim().toUpperCase();if(v==='STUDENT'){code=v;toast('10% הנחת סטודנט הופעלה')}else{code='';toast('הקוד לא מוכר')}render()};
 const modal=(id,on)=>$(id).classList.toggle('on',on);
-$('#toCheckout').onclick=()=>{const t=totals();$('#coSum').textContent='לתשלום: '+money(t.tot)+(t.disc?' (כולל הנחת סטודנט)':'');$('#payBtn').textContent='לתשלום '+money(t.tot);openCart(false);modal('#checkout',true);$('#nm').focus()};
+$('#toCheckout').onclick=()=>{const t=totals();$('#coSum').textContent='לתשלום: '+money(t.tot)+(t.disc?' (כולל הנחת סטודנט)':'');openCart(false);modal('#checkout',true);$('#nm').focus()};
 $('#closeCo').onclick=()=>modal('#checkout',false);
 $('#coForm').addEventListener('submit',e=>{e.preventDefault();
   const miss=[['#nm','שם'],['#ph','טלפון'],['#ad','כתובת'],['#ct','עיר']].filter(([s])=>!$(s).value.trim()).map(x=>x[1]);
   if(miss.length){$('#err').textContent='חסר: '+miss.join(', ');return}
   if(!/^0\d{1,2}-?\d{7}$/.test($('#ph').value.replace(/\s/g,''))){$('#err').textContent='מספר הטלפון לא נראה תקין';return}
   if(!$('#adult').checked){$('#err').textContent='צריך לאשר גיל 18+';return}
-  $('#err').textContent='';modal('#checkout',false);$('#orderNo').textContent='מספר הזמנה לדוגמה: AL-'+(1000+Math.floor(Math.random()*9000));cart={};code='';save();render();modal('#done',true)});
+  $('#err').textContent='';const t=totals(),no='AL-'+(1000+Math.floor(Math.random()*9000));
+  const lines=P.filter(p=>cart[p.id]).map(p=>`• ${p.name} × ${cart[p.id]} = ${money(p.price*cart[p.id])}`);
+  const pay=(document.querySelector('input[name=pay]:checked')||{}).value||'';
+  const msg=['היי! הזמנה חדשה מהאתר של עלה 🌿','מספר הזמנה: '+no,'',...lines,'',(t.disc?'הנחת סטודנט: −'+money(t.disc)+'\n':'')+'משלוח: '+(t.ship?money(t.ship):'חינם'),'סה״כ: '+money(t.tot),'','שם: '+$('#nm').value.trim(),'טלפון: '+$('#ph').value.trim(),'כתובת: '+$('#ad').value.trim()+', '+$('#ct').value.trim(),'חלון משלוח: '+$('#slot').value,'תשלום: '+pay,'אני מעל 18 ✓'].join('\n');
+  const url='https://wa.me/972526322382?text='+encodeURIComponent(msg);
+  $('#waOrder').href=url;$('#orderNo').textContent='מספר הזמנה: '+no;modal('#checkout',false);modal('#done',true);
+  cart={};code='';save();render();
+  try{window.location.href=url}catch(e){}});
 $('#doneOk').onclick=()=>modal('#done',false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){openCart(false);modal('#checkout',false);modal('#done',false)}});
 
